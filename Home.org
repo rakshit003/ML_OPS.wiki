@@ -2,4 +2,4 @@
 
 Dev Ops is a practice to help developer , tester and ops team to put seamlessly put application to production
 
-Dev Ops is not a tool, but a set of practices tools and application.
+Dev Ops is not a tool, but a set of practices tools and application to automate CICD process
