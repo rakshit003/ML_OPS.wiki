@@ -6,3 +6,5 @@ Dev Ops is not a tool, but a set of practices tools and application to automate 
 
 For Repository we can use git, bitbucket , subversion, mercurial also called version control tools.
 With Repository you can maintain different versions.
+
+Jenkins is best too for continuous integration.
