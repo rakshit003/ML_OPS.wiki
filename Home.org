@@ -8,6 +8,8 @@ For Repository we can use git, bitbucket , subversion, mercurial also called ver
 With Repository you can maintain different versions.
 
 Jenkins is best too for continuous integration.
-continuous development can be performed from bit bucket or git
-Continuously Development also need continuous testing and continuous deployment. Jenkins has to work a developer and build customised plugins.
+continuous development can be performed from bit bucket or git. But in order to deploy to prod we need to package code test and deploy the code, for that we need continuous integration which is done by Jenkins. Jenkins has to work a developer and build customised plugins.
+As soon as a developer commit the code Jenkins runs and package test and deploy the code. Jenkins can run all the independent code be parellely
+
+Only Main branch will go into prod. Developers commit will join the main branch
 
