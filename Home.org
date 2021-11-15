@@ -22,4 +22,5 @@ generally a server has huge configuration and resources but our application only
 What if we want a flexible virtual machine architecture. if a VM resources are not needed for a given time it can be release. This is done by containerisation. Tools like docker are used for the same.VM is at hardware level and container is at OS level. within a server we can have millions of containers. Containers can work on only 1 OS as it sits on top of it, containers are just logic so they get activated only once they receive a request , hence they do not reserve any computer resources.It only takes an milli second to launch the conatiner instance unlike VM with needs OS load time to bring it up
 Container is up with help of an image. We can use an existing image by someone.
 Applications Containers when its a micro service and does not have a huge functionality.
-a container consists of an entire runtime environment: an application, plus all its dependencies, libraries and other binaries, and configuration files needed to run it, bundled into one package
+
+A container consists of an entire runtime environment: an application, plus all its dependencies, libraries and other binaries, and configuration files needed to run it, bundled into one package
