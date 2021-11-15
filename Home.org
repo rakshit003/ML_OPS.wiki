@@ -12,5 +12,5 @@ continuous development can be performed from bit bucket or git. But in order to 
 As soon as a developer commit the code Jenkins runs and package test and deploy the code. Jenkins can run all the independent code be parellely
 Only Main branch will go into prod. Developers commit will join the main branch
 
-Configuration management tools like ansible ,chef , pupet makes sure required infra in all servers are up and running all the times,
+Configuration management tools like ansible ,chef , pupet makes sure required infra in all servers are up and running all the times and the same version of software are present in each sever
 
