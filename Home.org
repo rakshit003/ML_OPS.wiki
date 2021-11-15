@@ -16,6 +16,7 @@ Only Main branch will go into prod. Developers commit will join the main branch
 Configuration management tools like ansible ,chef , pupet makes sure required infra in all servers are up and running all the times and the same version of software are present in each sever
 
 ** Virtualization(VM)
-generally a server has huge configuration and resources but our application only needs limited resources. We can build Virtual machine to borrow limited set of resources from a server and dedicate it to our application bunch of these machines can be put together in a container
+generally a server has huge configuration and resources but our application only needs limited resources. We can build Virtual machine to borrow limited set of resources from a server and dedicate it to our application. 
+A bunch of these machines can be put together in a container
 
 
