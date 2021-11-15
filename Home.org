@@ -24,3 +24,6 @@ Container is up with help of an image. We can use an existing image by someone.
 Applications Containers when its a micro service and does not have a huge functionality.
 
 A container consists of an entire runtime environment: an application, plus all its dependencies, libraries and other binaries, and configuration files needed to run it, bundled into one package
+
+** Azure
+Subscription
