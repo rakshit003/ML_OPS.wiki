@@ -26,4 +26,6 @@ Applications Containers when its a micro service and does not have a huge functi
 A container consists of an entire runtime environment: an application, plus all its dependencies, libraries and other binaries, and configuration files needed to run it, bundled into one package
 
 ** Azure
-Subscription
+
+Access:
+Subscription followed by Resource Group
