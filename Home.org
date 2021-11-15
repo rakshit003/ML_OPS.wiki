@@ -19,6 +19,5 @@ Configuration management tools like ansible ,chef , pupet makes sure required in
 generally a server has huge configuration and resources but our application only needs limited resources. We can build Virtual machine to borrow limited set of resources from a server and dedicate it to our application. So a single server can be divided into multiple virtual machines.
 
 ** Containerisation
-What if we want a flexible virtual machine architecture. if a VM resources are not needed for a given time it can be release. This is done by containerization. Tools like docker are used for the same.
-Hardware -> 
+What if we want a flexible virtual machine architecture. if a VM resources are not needed for a given time it can be release. This is done by containerisation. Tools like docker are used for the same.VM is at hardware level and container is at OS level.
 
