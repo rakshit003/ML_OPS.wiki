@@ -1,4 +1,4 @@
-# ML Ops Practices
+* ML Ops Practices
 
 Dev Ops is a practice to help developer , tester and ops team to put seamlessly put application to production
 
@@ -7,6 +7,7 @@ Dev Ops is not a tool, but a set of practices tools and application to automate 
 For Repository we can use git, bitbucket , subversion, mercurial also called version control tools.
 With Repository you can maintain different versions.
 
+** Jenkins
 Jenkins is best too for continuous integration.
 continuous development can be performed from bit bucket or git. But in order to deploy to prod we need to package code test and deploy the code, for that we need continuous integration which is done by Jenkins. Jenkins has to work a developer and build customised plugins.
 As soon as a developer commit the code Jenkins runs and package test and deploy the code. Jenkins can run all the independent code be parellely
@@ -14,3 +15,4 @@ Only Main branch will go into prod. Developers commit will join the main branch
 
 Configuration management tools like ansible ,chef , pupet makes sure required infra in all servers are up and running all the times and the same version of software are present in each sever
 
+** Virtualization(VM)
