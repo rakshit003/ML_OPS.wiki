@@ -28,4 +28,4 @@ A container consists of an entire runtime environment: an application, plus all 
 ** Azure
 
 Access:
-Subscription followed by Resource Group
+Subscription followed by Resource Group. After this all your application and microservices will should be tagged to specific resource group
