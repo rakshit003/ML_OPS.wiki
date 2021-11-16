@@ -36,10 +36,13 @@ vim dockerfile
 
 Below docker file will initate a unbuntu instance and install a vim package and print hello metlife on screen
 /***
-From.    ubuntu 
+From.    ubuntu
 Mainttainer    "sateeh"
+
 Run           apt-get update
+
 Run            apt-get vim -y
+
 CMD            /bin/echo "hello Metlife"
 
 dockerbuild -t met1/ubuntu:dockerfile
