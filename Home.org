@@ -29,6 +29,7 @@ ACI -> Azure Container Instance -> to spin
 
 Docker is an open source containerization platform. It enables developers to package applications into containers—standardized executable components combining application source code with the operating system (OS) libraries and dependencies required to run that code in any environment.
 Docker containers can run on a developer’s local laptop, on physical or virtual machines in a data center, on cloud providers, or in a mixture of environments. Docker separates application code from infrastructure.
+Multiple Docker containers can run on common host OS unlike Virtual Machines which needs a seperate kernal and OS for each instance running on top of host OS
 
 Docker Image -> image contain application code, libraries, tools, dependencies and other files needed to make an application run(similar to anaconda virtual environment).
 A Docker image is a file used to execute code in a Docker container. 
