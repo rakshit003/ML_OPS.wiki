@@ -23,11 +23,13 @@ Applications Containers when its a micro service and does not have a huge functi
 
 A container consists of an entire runtime environment: an application, plus all its dependencies, libraries and other binaries, and configuration files needed to run it, bundled into one package
 
+*** Implementation
 ACR-> Azure container registory -> to store images
 ACI -> Azure Container Instance -> to spin
 
 Docker Image -> image contain application code, libraries, tools, dependencies and other files needed to make an application run.
 A Docker image is a file used to execute code in a Docker container. 
+
 
 ** Azure
 
