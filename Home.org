@@ -34,7 +34,7 @@ A Docker image is a file used to execute code in a Docker container.
 create using Yaml file: it is a config file used to create an image
 vim dockerfile
 
-Below docker file will initate a unbuntu instance and install a vim package and print hello metlife on screen
+Below docker file will initate a unbuntu image instance from free docker hub and install a vim package and print hello metlife on screen
 
 /***
 From.    ubuntu
