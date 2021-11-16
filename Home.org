@@ -34,6 +34,9 @@ Docker Image -> image contain application code, libraries, tools, dependencies a
 A Docker image is a file used to execute code in a Docker container. 
 
 *** Creating docker image
+Docker image are instructions for creating a Docker container.Often, an image is based on another image, with some additional customization Often, an image is based on another image, with some additional customisation.
+For example, you may build an image which is based on the ubuntu image, but installs the Apache web server and your application, as well as the configuration details needed to make your application run.
+
 create using Yaml file: it is a config file used to create an image
 vim dockerfile
 
@@ -52,6 +55,11 @@ CMD            /bin/echo "hello Metlife"
 
 dockerbuild -t met1/ubuntu:dockerfile
 ***/
+
+
+Container: A container is a runnable instance of an image. You can create, start, stop, move, or delete a container.
+You can connect a container to one or more networks, attach storage to it, or even create a new image based on its current state.
+By default, a container is relatively well isolated from other containers and its host machine.
 
 ** Azure
 
