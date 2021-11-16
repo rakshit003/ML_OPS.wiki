@@ -62,6 +62,8 @@ Container: A container is a runnable instance of an image. You can create, start
 You can connect a container to one or more networks, attach storage to it, or even create a new image based on its current state.
 By default, a container is relatively well isolated from other containers and its host machine.
 
+[[https://cloudacademy.com/wp-content/uploads/2019/10/Docker-vs..png]]
+
 ** Azure
 
 Access:
