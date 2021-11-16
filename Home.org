@@ -35,8 +35,10 @@ create using Yaml file: it is a config file used to create an image
 vim dockerfile
 
 Below docker file will initate a unbuntu instance and install a vim package and print hello metlife on screen
+
 /***
 From.    ubuntu
+
 Mainttainer    "sateeh"
 
 Run           apt-get update
