@@ -27,8 +27,22 @@ A container consists of an entire runtime environment: an application, plus all 
 ACR-> Azure container registory -> to store images
 ACI -> Azure Container Instance -> to spin
 
-Docker Image -> image contain application code, libraries, tools, dependencies and other files needed to make an application run.
+Docker Image -> image contain application code, libraries, tools, dependencies and other files needed to make an application run(similar to anaconda virtual environment).
 A Docker image is a file used to execute code in a Docker container. 
+
+*** Creating docker image
+create using Yaml file:
+vim dockerfile
+
+Below docker file will initate a unbuntu instance and install a vim package and print hello metlife on screen
+
+From.    ubuntu 
+Mainttainer    "sateeh"
+Run           apt-get update
+Run            apt-get vim -y
+CMD            /bin/echo "hello Metlife"
+
+
 
 
 ** Azure
