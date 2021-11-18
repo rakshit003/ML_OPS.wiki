@@ -72,3 +72,4 @@ Subscription followed by Resource Group. After this all your application and mic
 
 *** Azure ML Studio
 create resource group > create ml workspace > create ml studio ml auto> create compute cluster > load dataset > select model > run model
+creating a compute server in ML as it has to install all the ML libraries
