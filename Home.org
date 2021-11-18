@@ -82,4 +82,4 @@ ML studio is mainly used for development purpose, we can achive Data transformat
 
 ** Azure Function
 FAAS -> you are able to run your code in azure servers without actually creating a compute resources. Underlining infra gets created by Azure
-and Azure automatically takes care of resources. It is very cost effective as it only charges you for time for which the code runs and is autoscalable. You can also configure dev ops pipelines through Azure functions
+and Azure automatically takes care of resources. It is very cost effective as it only charges you for time for which the code runs and is autoscalable. You can also configure dev ops pipelines through Azure functions. Its similar to lamda on AWS
