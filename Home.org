@@ -78,4 +78,4 @@ under notebooks you can create your own python notebook to write model
 Automated Ml is a UI version where you only need to select dataset , target label and model
 
 Usually For ML , we can use for devops pipelines to do production deployment
-ML studio is mainly used for development purpose
+ML studio is mainly used for development purpose, we can achive Data transformation and model dev and also pipelines through Azure ML
