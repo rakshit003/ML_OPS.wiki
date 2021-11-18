@@ -67,4 +67,5 @@ By default, a container is relatively well isolated from other containers and it
 ** Azure
 
 Access:
+Resource group: The resource group stores metadata about the resources. A resource group is a container that holds related resources for an Azure solution.
 Subscription followed by Resource Group. After this all your application and microservices will should be tagged to specific resource group
