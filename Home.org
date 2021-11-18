@@ -69,3 +69,6 @@ By default, a container is relatively well isolated from other containers and it
 Access:
 Resource group: The resource group stores metadata about the resources. A resource group is a container that holds related resources for an Azure solution.
 Subscription followed by Resource Group. After this all your application and microservices will should be tagged to specific resource group
+
+*** Azure ML Studio
+create resource group > create ml workspace > create ml studio ml auto> create compute cluster > load dataset > select model > run model
