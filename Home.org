@@ -79,3 +79,7 @@ Automated Ml is a UI version where you only need to select dataset , target labe
 
 Usually For ML , we can use for devops pipelines to do production deployment
 ML studio is mainly used for development purpose, we can achive Data transformation and model dev and also pipelines through Azure ML
+
+** Azure Function
+FAAS -> you are able to run your code in azure servers without actually creating a compute resources. Underlining infra gets created by Azure
+and Azure automatically takes care of resources. It is very cost effective as it only charges you for time for which the code runs.
